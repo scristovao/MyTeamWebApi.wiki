@@ -2,7 +2,9 @@ MyTeamWebApi is a sample solution produced with .Net Core v.2.1. following MVC W
 
 Prerequisites for rebuild and debugging: .NET Core 2.1 SDK or later.
 
+Instructions:
 * Start the API: <project folder>\dotnet run;
+* API enpoint: https://localhost:5001/api/teams
 * Run tests: <test project folder>\dotnet test;
 
 Additional Notes: 
