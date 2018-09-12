@@ -6,4 +6,4 @@ Start the API: <project folder>\dotnet run
 
 Run tests: <test project folder>\dotnet test
 
-Notes: this project was created using VS Code and VSC setting were also uploaded
+Aditional Note: API and test projects were created using VS Code and VSC settings were uploaded
