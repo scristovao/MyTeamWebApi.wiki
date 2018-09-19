@@ -1,6 +1,6 @@
 MyTeamWebApi is a sample solution produced with .Net Core v.2.1. following MVC WebApi architecture.
 
-Prerequisites for rebuild and debugging: .NET Core 2.1 SDK or later.
+Prerequisites for rebuild and debugging: .NET Core 2.1 SDK (https://microsoft.com/net/core).
 
 Instructions:
 * Start the API: <project folder>\dotnet run;
