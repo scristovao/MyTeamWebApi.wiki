@@ -1,4 +1,4 @@
-MyTeamWebApi is a sample solution produced with .Net Core following MVC WebApi architecture.
+MyTeamWebApi is a sample WebApi+TestSuite solution produced with .Net Core following MVC architecture.
 
 Prerequisites for rebuild and debugging: .NET Core 2.1 SDK (https://microsoft.com/net/core).
 
